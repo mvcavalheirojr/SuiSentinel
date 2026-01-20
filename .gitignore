@@ -1,0 +1,13 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Move
+build/
+*.mv
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

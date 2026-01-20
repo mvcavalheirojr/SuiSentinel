@@ -1,14 +1,13 @@
 #[test_only]
 module sentinel_contract::sentinel_tests {
     use sui::test_scenario;
-    use sui::coin::{Self, Coin};
+    use sui::coin;
     use sui::sui::SUI;
     use sentinel_contract::vault::{Self, Vault, AdminCap};
 
     // Test addresses
     const ADMIN: address = @0xA;
     const USER1: address = @0xB;
-    const ATTACKER: address = @0xC;
 
     #[test]
     fun test_deposit_and_withdraw() {

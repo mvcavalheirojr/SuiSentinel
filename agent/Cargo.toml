@@ -1,0 +1,10 @@
+[package]
+name = "agent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.28", features = ["full"] }
+anyhow = "1.0"
+sui-sdk = { git = "https://github.com/MystenLabs/sui.git", rev = "testnet" }
+

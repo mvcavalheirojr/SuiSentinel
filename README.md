@@ -57,4 +57,3 @@ cargo run
 
 ---
 *Developed by Marcos Valdecir Cavalheiro Júnior*
-*Specialist in Robotics, AI & Digital Forensics*

@@ -59,9 +59,10 @@ cargo run
 ```
 
 ## 🔮 Roadmap
-- [x] **Phase 1**: Core Vault & Shutdown Logic (Completed)
-- [x] **Phase 2**: Forensic Analysis Engine (Offline Refactor Completed)
-- [ ] **Phase 3**: Mainnet Deployment & TEE (Trusted Execution Environment) Integration
+- [x] **Phase 1**: Foundation (Completed)
+- [ ] **Phase 2**: Alpha Testnet (Deployment & Live Monitoring)
+- [ ] **Phase 3**: Beta & Audits (MPC, DePIN, Third-Party Audits)
+- [ ] **Phase 4**: Mainnet Launch (DAO Governance)
 
 ---
 *Developed by Marcos Valdecir Cavalheiro Júnior*

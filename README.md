@@ -4,6 +4,14 @@
 
 SuiSentinel is an infrastructure-grade security protocol that bridges **Digital Forensics** with **DeFi Automation**. Unlike traditional audits that happen *before* deployment, SuiSentinel provides **Real-Time Active Defense** against hacks and anomalies.
 
+## 📚 Documentation
+- **[📜 Litepaper](./doc/LITEPAPER.md)**: The "Whitepaper" abstract explaining the Active Defense concept.
+- **[🗺️ Roadmap](./ROADMAP.md)**: Development phases and milestones.
+- **[🏗️ Architecture](./doc/ARCHITECTURE.md)**: Technical diagrams (Mermaid) of the Vault-Agent loop.
+- **[🛡️ Security Policy](./SECURITY.md)**: Disclosure policy.
+- **[🤝 Contributing](./CONTRIBUTING.md)**: Guidelines for open source.
+- **[⚖️ License](./LICENSE)**: MIT License.
+
 ## 🏗️ Architecture
 
 The system consists of two critical components working in tandem:
@@ -51,9 +59,10 @@ cargo run
 ```
 
 ## 🔮 Roadmap
-- [x] **Phase 1**: Core Vault & Shutdown Logic (Completed)
-- [x] **Phase 2**: Forensic Analysis Engine (Offline Refactor Completed)
-- [ ] **Phase 3**: Mainnet Deployment & TEE (Trusted Execution Environment) Integration
+- [x] **Phase 1**: Foundation (Completed)
+- [ ] **Phase 2**: Alpha Testnet (Deployment & Live Monitoring)
+- [ ] **Phase 3**: Beta & Audits (MPC, DePIN, Third-Party Audits)
+- [ ] **Phase 4**: Mainnet Launch (DAO Governance)
 
 ---
 *Developed by Marcos Valdecir Cavalheiro Júnior*

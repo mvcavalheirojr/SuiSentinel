@@ -83,6 +83,7 @@ public fun deposit(vault: &mut Vault, coin: Coin<SUI>, ctx: &mut TxContext) {
 }
 
 /// Withdraw SUI
+#[allow(lint(self_transfer))]
 public fun withdraw(vault: &mut Vault, amount: u64, ctx: &mut TxContext) {
     assert!(!vault.is_paused, EPaused);
     
@@ -112,6 +113,7 @@ public fun emergency_shutdown(_: &AdminCap, vault: &mut Vault, ctx: &TxContext) 
 }
 
 /// Emergency Withdraw (Admin Only) - To evacuate funds to a safe wallet
+#[allow(lint(self_transfer))]
 public fun emergency_evacuate(_: &AdminCap, vault: &mut Vault, ctx: &mut TxContext) {
     let amount = vault.balance.value();
     let coin = coin::take(&mut vault.balance, amount, ctx);

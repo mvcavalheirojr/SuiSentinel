@@ -6,5 +6,5 @@ edition = "2024"
 [dependencies]
 tokio = { version = "1.28", features = ["full"] }
 anyhow = "1.0"
-sui-sdk = { git = "https://github.com/MystenLabs/sui.git", rev = "testnet" }
+sui-sdk = { git = "https://github.com/MystenLabs/sui.git", rev = "testnet-v1.37.3" }
 
